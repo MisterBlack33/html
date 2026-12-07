@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Die Spielewelt der AE II: Empfehlungen, Angebote und unser Team.">
+    <title>AE II - Game Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Zum Hauptinhalt springen</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="AE II – Startseite"><img class="brand-logo" src="assets/img/header/steam-logo.svg" alt="Steam"><span class="brand-name">AE II</span></a>
+        <nav class="primary-nav" aria-label="Hauptnavigation">
+          <button type="button" class="nav-button" data-page="store" aria-current="page" lang="en">STORE</button>
+          <button type="button" class="nav-button" data-page="community" lang="en">COMMUNITY</button>
+          <button type="button" class="nav-button" data-page="library" lang="en">LIBRARY</button>
+        </nav>
+        <p class="header-note">25AE II</p>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section id="page-store" class="page" aria-labelledby="page-title">
+        <div class="page-heading">
+          <h1 id="page-title" tabindex="-1" lang="en">Store</h1>
+        </div>
+        <nav class="store-toolbar" aria-label="Store navigation">
+          <div class="store-links">
+            <a href="https://confluence.webapp.sdst.sbaintern.de/display/ITA/Ausbildungsplan#Ausbildungsplan-Seminare">Seminare</a>
+            <a href="https://confluence.webapp.sdst.sbaintern.de/">Confluence</a>
+            <a href="https://confluence.webapp.sdst.sbaintern.de/display/ITA/Ausbildungsteam">Ausbilderteam</a>
+          </div>
+          <div class="search-wrap">
+            <label for="store-search" lang="en">Search</label>
+            <input id="store-search" type="search" autocomplete="off" placeholder="Search games" lang="en">
+          </div>
+        </nav>
+        <div class="store-layout">
+          <aside class="store-sidebar" aria-label="Store sections">
+            <a class="promo-link" href="#recommended"><img class="promo-image deck-image" src="assets/img/header/domideck.png" alt=""><span><strong>Domi Deck</strong><small>Spiele für unterwegs</small></span></a>
+            <a class="promo-link" href="#offers"><img class="promo-image gift-image" src="assets/img/header/steamgiftcards.png" alt=""><span><strong>Gift Cards</strong><small>Verschenke Spiele</small></span></a>
+            <h2 lang="en">Recommended</h2>
+            <a href="#recommended" lang="en">By Friends</a>
+            <a href="#recommended" lang="en">By Curators</a>
+            <a href="#recommended" lang="en">Tags</a>
+            <h2 lang="en">Browse Categories</h2>
+            <a href="#trending" lang="en">Top Sellers</a>
+            <a href="#trending" lang="en">New Releases</a>
+            <a href="#offers" lang="en">Special Offers</a>
+            <a href="#trending" lang="en">VR Titles</a>
+            <a href="#trending" lang="en">Controller Support</a>
+            <a href="#recommended" lang="en">Optimized for Domi Deck</a>
+          </aside>
+          <div class="store-content">
+            <section id="recommended" class="content-section" aria-labelledby="recommended-title">
+              <h2 id="recommended-title" lang="en">Featured &amp; Recommended</h2>
+              <div class="featured-shell">
+                <button type="button" class="carousel-control previous" aria-label="Previous featured game">‹</button>
+                <div id="recommended-list" class="recommended-list" aria-live="polite"></div>
+                <button type="button" class="carousel-control next" aria-label="Next featured game">›</button>
+              </div>
+              <div id="featured-indicators" class="featured-indicators" aria-label="Select featured game"></div>
+              <p id="search-status" class="visually-hidden" aria-live="polite"></p>
+            </section>
+            <section id="offers" class="content-section" aria-labelledby="offers-title">
+              <h2 id="offers-title" lang="en">Special Offers</h2>
+              <div id="offers-list" class="card-grid"></div>
+            </section>
+            <section id="trending" class="content-section" aria-labelledby="trending-title">
+              <h2 id="trending-title" lang="en">New &amp; Trending</h2>
+              <div id="trending-list" class="card-grid"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-community" class="page" aria-labelledby="community-title" hidden>
+        <div class="page-heading">
+          <h1 id="community-title" tabindex="-1">Community</h1>
+          <p lang="en">Connect with friends, join groups and explore what the community is playing.</p>
+        </div>
+        <div class="panel">
+          <h2>Gemeinsam statt allein</h2>
+          <p>Waren zu faul das auch noch zu machen.</p>
+          <button type="button" class="button" data-page="library" lang="en">View the team</button>
+        </div>
+      </section>
+
+      <section id="page-library" class="page" aria-labelledby="library-title" hidden>
+        <div class="page-heading">
+          <h1 id="library-title" tabindex="-1">Bibliothek</h1>
+          <p lang="en">Meet the people behind the AE II games library.</p>
+        </div>
+        <div class="library-layout">
+          <nav class="library-nav" aria-label="Personengruppen">
+            <button type="button" data-group="azubi" aria-pressed="true">Auszubildende</button>
+            <button type="button" data-group="ausbilder" aria-pressed="false">Ausbilder</button>
+            <button type="button" data-group="vorstand" aria-pressed="false">Vorstand</button>
+          </nav>
+          <section class="library-content" aria-labelledby="group-title">
+            <h2 id="group-title">Auszubildende</h2>
+            <div id="people-list" class="people-grid" aria-live="polite"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="person-dialog" aria-labelledby="dialog-title">
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Profil schließen">Schließen <span aria-hidden="true">×</span></button>
+      </form>
+      <div id="dialog-content"></div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>AE II Spielewelt · Ein internes Fanprojekt, nicht mit Steam verbunden.</p>
+    </footer>
+  </body>
+</html>
